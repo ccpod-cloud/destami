@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ccpod-cloud.github.io/destami/privacy/">
+<title>Destami · Privacy</title>
+<style>
+:root{--ink:#14181f;--muted:#5a6270;--bg:#f6f7f9;--card:#fff;--line:#dfe3ea;--primary:#2255d4}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ebf0;--muted:#a1a9b8;--bg:#0f1218;--card:#161b24;--line:#2a313e;--primary:#7aa2ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:30px;line-height:1.2;margin:8px 0 6px}h2{font-size:19px;margin:28px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+.muted{color:var(--muted)}hr{border:0;border-top:1px solid var(--line);margin:44px 0}
+a{color:var(--primary)}li{margin:4px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 16px;margin-top:16px}
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="../">← Destami</a> · <a href="#en" lang="en">English</a> · <a href="#delete">Cancella i dati / Delete data</a></p>
+<section lang="it">
+<h1>Informativa sulla privacy di Destami</h1>
+<p>Ultimo aggiornamento: 8 dicembre 2026.</p>
+<h2>1. Chi siamo</h2>
+<p>Titolare del trattamento: Agere Lab, e-mail ciao@agerelab.online. Non è stato nominato un DPO.</p>
+<h2>2. In breve</h2>
+<p>Destami non richiede un account. Le tue sveglie, le impostazioni, le promesse e lo storico delle mattine restano sul tuo telefono. Non abbiamo un server che riceve questi dati. Non ci sono pubblicità, strumenti nostri di analisi dell'uso, segnalazione automatica degli errori, intelligenza artificiale né tracciamento tra app e siti. L'unico servizio esterno a cui l'app si collega è RevenueCat, per gli acquisti (punto 7), oltre ad Apple (StoreKit) per il pagamento. Le pagine di questa informativa sono ospitate su GitHub Pages (punto 6).</p>
+<h2>3. Dati che restano sul telefono</h2>
+<p>Nella memoria dell'app, sul tuo telefono, si salvano:</p>
+<ul>
+<li>le sveglie (orari, giorni, missione, suoneria) e le etichette che scrivi (testo libero, fino a 40 caratteri): l'etichetta può essere mostrata da iOS nel titolo dell'allarme a schermo bloccato;</li>
+<li>le impostazioni (tema, volume e posticipo predefiniti, suoneria, lingua);</li>
+<li>le <strong>promesse</strong>, cioè la frase che scrivi la sera per la mattina dopo (solo l'ultima per ogni sveglia);</li>
+<li>lo <strong>storico delle mattine</strong> (data, orario previsto, esito, posticipi, tipo di missione), fino a 400 voci.</li>
+</ul>
+<p>Le sveglie sono registrate anche in AlarmKit, la funzione di iOS che le fa suonare: questa parte la gestisce il sistema. Noi non riceviamo nessuno di questi dati e non possiamo vederli. Se disinstalli l'app, il sistema li cancella, salvo le copie di backup del sistema (punto 3.1) e i file che hai esportato.</p>
+<p>L'app tiene anche un registro tecnico di diagnostica sul telefono (orari, esiti, identificativi brevi delle sveglie, versione di iOS, modello del telefono, lingua e fuso orario), con un massimo di 1.000 righe. Nel registro non entra mai il testo che scrivi (promesse, etichette). Esce dal telefono solo se, nella schermata tecnica di diagnostica, tocchi «Copia rapporto» (il rapporto può contenere anche orari e giorni delle tue sveglie) e lo incolli tu dove vuoi.</p>
+<p>La lingua scelta e lo stato dell'acquisto Pro (per ricordarlo) sono salvati nella memoria locale della finestra dell'app (localStorage).</p>
+<h3>3.1 Backup del sistema</h3>
+<p>I file dell'app sul telefono possono essere inclusi nel backup di iPhone, secondo le tue impostazioni: backup iCloud o backup sul computer. Questi backup li gestisce Apple, non noi.</p>
+<h3>3.2 Copia che esporti tu</h3>
+<p>Con «Esporta una copia» crei un file e lo passi al foglio di condivisione di iOS: dove va lo scegli tu. Il file non è protetto da password e può contenere le frasi delle tue promesse. Noi non lo riceviamo.</p>
+<h2>4. Permessi</h2>
+<ul>
+<li><strong>Sveglie (AlarmKit):</strong> serve a programmare gli allarmi, che suonano anche con l'app chiusa, a telefono bloccato e in modalità silenziosa. Il sistema lo chiede una volta, dopo una schermata che spiega il motivo. Senza questo permesso iOS non permette di programmare sveglie.</li>
+<li><strong>Movimento:</strong> serve solo alla missione «Scuoti». L'accelerometro si legge soltanto mentre la missione è aperta; dal sensore si tiene soltanto il conteggio delle scosse. I valori restano sul telefono, non si salvano e non escono.</li>
+</ul>
+<p>L'app non chiede accesso a notifiche, posizione, foto, contatti, microfono o fotocamera.</p>
+<h2>5. Cosa non facciamo</h2>
+<p>L'app non ha account, pubblicità, strumenti nostri che analizzano come la usi, segnalazione automatica degli errori, intelligenza artificiale o tracciamento tra app e siti. Non vendiamo dati e non prendiamo decisioni automatizzate che ti riguardano. Destami non è un dispositivo medico e non raccoglie né analizza dati sul sonno o sulla salute.</p>
+<h2>6. Connessioni</h2>
+<ul>
+<li>RevenueCat: l'app si collega a RevenueCat per leggere lo stato dell'acquisto e il prezzo dello store, anche se non acquisti niente (punto 7).</li>
+<li>Apple StoreKit: per il pagamento.</li>
+<li>Link: aprono nel browser questa informativa e le condizioni d'uso di Apple (EULA), oppure la tua app di posta per scriverci. Si aprono solo con un tuo tocco.</li>
+<li>Queste pagine sono ospitate su GitHub Pages, servizio di GitHub, Inc. (USA): come ogni sito, GitHub riceve i dati tecnici della richiesta, per esempio l'indirizzo IP.</li>
+</ul>
+<p>Non ci sono altre connessioni di rete. Nessuna sveglia, promessa o dato di storico viene inviato da noi o da servizi terzi.</p>
+<h2>7. Acquisti e RevenueCat</h2>
+<p>Destami Pro è un acquisto in-app una tantum, non consumabile (prodotto com.destami.app.pro_lifetime), non un abbonamento, gestito da Apple App Store. Il prezzo è indicato nello store prima dell'acquisto. Noi non vediamo e non conserviamo i dati di pagamento come carta, nome e indirizzo.</p>
+<p>Per verificare l'acquisto, ripristinarlo su un altro dispositivo e avere statistiche aggregate sulle vendite usiamo RevenueCat, servizio di RevenueCat, Inc. (USA). L'SDK di RevenueCat si avvia quando apri l'app. RevenueCat riceve: un identificativo casuale generato dall'SDK (App User ID), che è un dato pseudonimo perché non contiene il tuo nome o la tua e-mail ma identifica la tua installazione; le informazioni sull'acquisto (prodotto, stato, cronologia acquisti); dati tecnici della richiesta come l'indirizzo IP e il tipo di dispositivo. Nella dichiarazione dei dati dell'App Store questo è indicato come «Acquisti»: non è collegato alla tua identità dall'app e non è usato per tracciarti. L'app non invia a RevenueCat le tue sveglie, promesse o storico. RevenueCat agisce come nostro responsabile del trattamento. Informativa di RevenueCat: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<h2>8. Eliminare i dati dal telefono</h2>
+<p>Puoi eliminare ogni sveglia dall'app. Disinstallando l'app il sistema cancella tutti i dati dell'app, compreso il registro di diagnostica. L'acquisto di Pro resta, perché è legato al tuo Apple ID, e si ripristina con «Ripristina acquisti». La disinstallazione non tocca i file di backup che hai esportato né le copie già presenti nel backup di sistema o di iCloud.</p>
+<h2>9. Conservazione e base giuridica</h2>
+<ul>
+<li>Dati sul telefono: restano sul telefono finché non li elimini dall'app o non disinstalli l'app. Non li trattiamo noi.</li>
+<li>Dati dell'acquisto presso RevenueCat: li conserviamo finché servono per riconoscere e ripristinare il tuo acquisto, secondo la politica di RevenueCat, oppure finché non ci chiedi di cancellarli, salvo quelli che dobbiamo conservare per obblighi di legge. Base giuridica: esecuzione del contratto (art. 6.1.b GDPR), cioè fornirti la versione Pro che hai acquistato.</li>
+<li>L'identificativo di RevenueCat e i dati tecnici delle richieste, come l'indirizzo IP, ricevuti all'avvio dell'app anche se non hai acquistato niente, e i dati tecnici ricevuti da GitHub quando apri queste pagine: base giuridica il nostro legittimo interesse a far funzionare e proteggere l'app e il sito (art. 6.1.f GDPR). Li conservano RevenueCat e GitHub secondo le loro informative.</li>
+<li>E-mail che ci scrivi: usiamo il tuo indirizzo e il contenuto del messaggio solo per risponderti, e li conserviamo per il tempo necessario a gestire la richiesta. Base giuridica: esecuzione di una tua richiesta (art. 6.1.b GDPR) o nostro legittimo interesse a darti assistenza (art. 6.1.f).</li>
+<li>Trasferimento negli Stati Uniti: RevenueCat e GitHub hanno sede negli Stati Uniti. Per RevenueCat il trasferimento avviene con le clausole contrattuali standard previste dal suo accordo sul trattamento dei dati; per GitHub, con le garanzie indicate nella sua informativa.</li>
+</ul>
+<h2>10. I tuoi diritti</h2>
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, e di non essere sottoposto a decisioni automatizzate (artt. 15-22 GDPR). Per esercitarli scrivi a ciao@agerelab.online: rispondiamo entro 30 giorni. Per i dati di acquisto presso RevenueCat indica, se la conosci, la data dell'acquisto, così possiamo trovare il tuo identificativo e chiederne la cancellazione. Per i dati ricevuti da GitHub puoi rivolgerti anche direttamente a loro. Hai anche diritto di proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it) o all'autorità di controllo del paese in cui vivi.</p>
+<h2 id="delete">11. Come eliminare i dati</h2>
+<ul>
+<li><strong>Sveglie, promesse, storico, impostazioni e registro di diagnostica</strong>: disinstalla l'app (le singole sveglie si eliminano dall'app; lo storico, le impostazioni e le promesse restano finché non disinstalli). I file esportati e le copie del backup di sistema li gestisci tu dal telefono e dal tuo account Apple.</li>
+<li><strong>Dati dell'acquisto</strong>, cioè l'identificativo presso RevenueCat: scrivi a <a href="mailto:ciao@agerelab.online?subject=Eliminazione%20dati%20Destami">ciao@agerelab.online</a> con oggetto «Eliminazione dati Destami». Rispondiamo entro 30 giorni. Lo storico degli acquisti resta presso Apple secondo le sue regole.</li>
+</ul>
+<h2>12. Minori</h2>
+<p>L'app è per un pubblico generale e non è rivolta ai bambini. Non raccogliamo consapevolmente dati di minori.</p>
+<h2>13. Modifiche</h2>
+<p>Se cambierà qualcosa, per esempio con l'aggiunta di nuove funzioni che inviano dati, aggiorneremo prima questa informativa e la data in alto, e aggiorneremo la dichiarazione dei dati nell'App Store.</p>
+<h2>14. Contatti</h2>
+<p>ciao@agerelab.online. Di solito rispondiamo in pochi giorni.</p>
+<p>Leggi anche i <a href="../terms/">Termini d'uso</a>.</p>
+</section>
+<hr>
+<section lang="en" id="en">
+<p class="muted"><a href="#delete-en">Delete data</a></p>
+<h1>Destami Privacy Policy</h1>
+<p>Last updated: 8 December 2026.</p>
+<h2>1. Who we are</h2>
+<p>Data controller: Agere Lab, email ciao@agerelab.online. No DPO has been appointed.</p>
+<h2>2. In short</h2>
+<p>Destami needs no account. Your alarms, settings, promises and morning history stay on your phone. We have no server that receives this data. There are no ads, no analytics tools of ours, no automatic error reporting, no artificial intelligence and no cross-app or cross-site tracking. The only external service the app connects to is RevenueCat, for purchases (section 7), besides Apple (StoreKit) for payment. The pages of this policy are hosted on GitHub Pages (section 6).</p>
+<h2>3. Data that stays on your device</h2>
+<p>In the app's storage on your phone the app saves:</p>
+<ul>
+<li>alarms (times, days, mission, sound) and the labels you type (free text, up to 40 characters): iOS may show the label in the alarm's title on the Lock Screen;</li>
+<li>settings (theme, default volume and snooze, sound, language);</li>
+<li><strong>promises</strong>, that is the sentence you write in the evening for the next morning (only the latest one per alarm);</li>
+<li>the <strong>morning history</strong> (date, scheduled time, outcome, snoozes, mission type), up to 400 entries.</li>
+</ul>
+<p>Alarms are also registered in AlarmKit, the iOS feature that makes them ring: the system manages that part. We receive none of this data and cannot see it. If you uninstall the app, the system deletes it, except for system backup copies (section 3.1) and files you exported.</p>
+<p>The app also keeps a technical diagnostic log on your phone (times, outcomes, short alarm identifiers, iOS version, phone model, language and time zone), up to 1,000 lines. Text you type (promises, labels) never enters the log. It leaves the phone only if, in the technical diagnostics screen, you tap "Copy report" (the report may also contain the times and days of your alarms) and paste it yourself wherever you wish.</p>
+<p>The chosen language and the Pro purchase status (to remember it) are kept in the local storage of the app's web view (localStorage).</p>
+<h3>3.1 System backups</h3>
+<p>The app's files on your phone may be included in the iPhone backup, depending on your settings: iCloud Backup or a computer backup. Apple, not us, manages these backups.</p>
+<h3>3.2 Copy you export yourself</h3>
+<p>With "Export a copy" you create a file and hand it to iOS's share sheet: you choose where it goes. The file is not password-protected and may contain the sentences of your promises. We do not receive it.</p>
+<h2>4. Permissions</h2>
+<ul>
+<li><strong>Alarms (AlarmKit):</strong> needed to schedule alarms, which ring even with the app closed, the phone locked and in silent mode. The system asks once, after a screen that explains why. Without this permission iOS does not allow alarms to be scheduled.</li>
+<li><strong>Motion:</strong> used only by the "Shake" mission. The accelerometer is read only while the mission is open; from the sensor we keep only the count of shakes. The values stay on the phone, are not saved and do not leave it.</li>
+</ul>
+<p>The app does not ask for access to notifications, location, photos, contacts, microphone or camera.</p>
+<h2>5. What we do not do</h2>
+<p>The app has no account, no advertising, no tools of ours that analyse how you use it, no automatic error reporting, no artificial intelligence and no cross-app or cross-site tracking. We do not sell data and do not make automated decisions about you. Destami is not a medical device and does not collect or analyse sleep or health data.</p>
+<h2>6. Connections</h2>
+<ul>
+<li>RevenueCat: the app connects to RevenueCat to read your purchase status and the store price, even if you buy nothing (section 7).</li>
+<li>Apple StoreKit: for payment.</li>
+<li>Links: they open this policy and Apple's standard terms of use (EULA) in the browser, or your mail app to write to us. They open only when you tap them.</li>
+<li>These pages are hosted on GitHub Pages, a service of GitHub, Inc. (USA): like any website, GitHub receives technical request data, for example your IP address.</li>
+</ul>
+<p>There are no other network connections. No alarm, promise or history data is sent by us or by third-party services.</p>
+<h2>7. Purchases and RevenueCat</h2>
+<p>Destami Pro is a one-time, non-consumable in-app purchase (product com.destami.app.pro_lifetime), not a subscription, handled by the Apple App Store. The price is shown in the store before you buy. We do not see or store payment details such as card, name and address.</p>
+<p>To verify the purchase, restore it on another device and see aggregated sales statistics we use RevenueCat, a service of RevenueCat, Inc. (USA). The RevenueCat SDK starts when you open the app. RevenueCat receives: a random identifier generated by the SDK (App User ID), which is pseudonymous data because it does not contain your name or email but identifies your installation; purchase information (product, status, purchase history); technical request data such as IP address and device type. In the App Store data declaration this is listed as "Purchases": the app does not link it to your identity and it is not used to track you. The app does not send your alarms, promises or history to RevenueCat. RevenueCat acts as our processor. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
+<h2>8. Deleting data from the phone</h2>
+<p>You can delete any alarm in the app. When you uninstall the app the system deletes all of the app's data, including the diagnostic log. Your Pro purchase remains, because it is linked to your Apple ID, and can be restored with "Restore purchases". Uninstalling does not touch backup files you exported or copies already in the system or iCloud backup.</p>
+<h2>9. Retention and legal basis</h2>
+<ul>
+<li>Data on the phone: it stays on the phone until you delete it in the app or uninstall the app. We do not process it.</li>
+<li>Purchase data at RevenueCat: we keep it as long as needed to recognise and restore your purchase, in line with RevenueCat's policy, or until you ask us to delete it, except data we must keep to meet legal obligations. Legal basis: performance of a contract (Art. 6(1)(b) GDPR), that is providing the Pro version you bought.</li>
+<li>The RevenueCat identifier and technical request data, such as your IP address, received when the app starts even if you have bought nothing, and technical data received by GitHub when you open these pages: legal basis our legitimate interest in running and protecting the app and the website (Art. 6(1)(f) GDPR). RevenueCat and GitHub keep it according to their policies.</li>
+<li>Emails you send us: we use your address and the message content only to reply, and keep them as long as needed to handle the request. Legal basis: Art. 6(1)(b) or 6(1)(f) GDPR.</li>
+<li>Transfer to the United States: RevenueCat and GitHub are based in the United States. For RevenueCat the transfer relies on the standard contractual clauses in its data processing agreement; for GitHub, on the safeguards described in its privacy notice.</li>
+</ul>
+<h2>10. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction, portability and objection, and not to be subject to automated decisions (Arts. 15-22 GDPR). To exercise them, write to ciao@agerelab.online: we reply within 30 days. For purchase data held by RevenueCat, give the purchase date if you know it, so we can find your identifier and ask for its deletion. For data received by GitHub you can also contact them directly. You also have the right to lodge a complaint with the Italian Data Protection Authority, the Garante per la protezione dei dati personali (www.garanteprivacy.it), or with the supervisory authority of the country where you live.</p>
+<h2 id="delete-en">11. How to delete your data</h2>
+<ul>
+<li><strong>Alarms, promises, history, settings and diagnostic log</strong>: uninstall the app (single alarms can be deleted in the app; history, settings and promises remain until you uninstall). You manage exported files and any system backup copies from your phone and your Apple account.</li>
+<li><strong>Purchase data</strong>, that is your app identifier held by RevenueCat: email <a href="mailto:ciao@agerelab.online?subject=Data%20deletion%20Destami">ciao@agerelab.online</a> with the subject "Data deletion Destami". We reply within 30 days. Purchase history stays with Apple under its own rules.</li>
+</ul>
+<h2>12. Children</h2>
+<p>The app is for a general audience and is not aimed at children. We do not knowingly collect children's data.</p>
+<h2>13. Changes</h2>
+<p>If anything changes, for example with new features that send data, we will first update this policy and the date above, and update the data declaration in the App Store.</p>
+<h2>14. Contact</h2>
+<p>ciao@agerelab.online. We usually reply within a few days.</p>
+<p>See also the <a href="../terms/#en">Terms of Use</a>.</p>
+</section>
+<p class="muted"><a href="../">Destami</a> · Agere Lab · <a href="mailto:ciao@agerelab.online">ciao@agerelab.online</a></p>
+</main>
+</body>
+</html>
